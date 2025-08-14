@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Changeur de couleurs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Changeur de couleur</h1>
+
+    <div id="color-box" aria-label="Boîte de couleur" role="img"></div>
+
+    <button id="change-color-btn" type="button">Changer de couleur</button>
+
+    <!-- Affiche la valeur actuelle (optionnel mais utile) -->
+    <p class="color-value" aria-live="polite">Couleur actuelle : <span id="color-value">#3498db</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
